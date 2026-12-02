@@ -1,0 +1,15 @@
+﻿id,fecha_hora,muestra,concentracion_pct,repeticion,producto,volumen_ml,distancia_cm,temperatura_c,vc_v,duracion_s,ventana_s,n_lecturas,v_etoh,v_ch4,v_nh3,rs_etoh,rs_ch4,rs_nh3,saturadas,notas,origen
+1,2026-12-01 16:36:57,control,0.0,1,Solución salina 0.9 % tibia,2.0,4.2,32,4.7,60,10,11,0.3455,0.8486,1.0971,12600.9,4538.7,3283.8,0,,sensor
+2,2026-12-01 16:42:37,etanol,1.0,1,Alcohol etílico 96°,2.0,4.2,32,4.7,60,10,11,0.5653,0.9888,1.0976,7345.4,3758.5,3281.7,0,,sensor
+3,2026-12-01 16:54:35,etanol,5.0,1,Alcohol etílico 96°,2.0,4.2,32,4.7,60,10,11,2.162,1.4294,1.1168,1179.3,2293.3,3209.0,0,,sensor
+4,2026-12-01 17:04:15,etanol,15.0,1,Alcohol etílico 96°,2.0,4.2,32,4.7,60,10,11,2.3758,1.5905,1.2015,982.7,1962.4,2916.8,0,,sensor
+5,2026-12-01 17:13:58,etanol,30.0,1,Alcohol etílico 96°,2.0,4.2,32,4.7,60,10,11,2.0262,2.1976,1.191,1345.4,1140.6,2948.5,0,,sensor
+6,2026-12-01 17:30:48,amoniaco,5.0,1,Ajax Amonia (limpiador con hidróxido de amonio),2.0,4.2,32,4.7,60,10,11,0.659,0.8648,1.1057,6134.7,4437.1,3250.9,0,,sensor
+7,2026-12-01 17:32:12,amoniaco,1.0,1,Ajax Amonia (limpiador con hidróxido de amonio),2.0,4.2,32,4.7,60,10,11,0.6199,0.8607,1.1039,6580.8,4460.9,3258.0,0,,sensor
+8,2026-12-01 17:34:30,amoniaco,15.0,1,Ajax Amonia (limpiador con hidróxido de amonio),2.0,4.2,32,4.7,60,10,11,0.6374,0.8491,1.1093,6374.7,4535.1,3237.0,0,,sensor
+9,2026-12-01 17:41:53,amoniaco,30.0,1,Ajax Amonia (limpiador con hidróxido de amonio),2.0,4.2,32,4.7,60,10,11,0.747,0.8802,1.1132,5292.3,4341.4,3222.2,0,,sensor
+10,2026-12-01 17:51:42,control,0.0,2,Solución salina 0.9 % tibia,2.0,4.2,32,4.7,60,10,11,0.7087,0.8845,1.1145,5631.2,4314.0,3216.9,0,,sensor
+11,2026-12-01 18:32:28,control,0.0,3,Solución salina 0.9 % tibia,2.0,2.5,32,4.7,60,10,11,0.4747,0.8274,1.1098,8901.2,4680.5,3234.9,0,,sensor
+12,2026-12-01 18:37:57,amoniaco,100.0,2,Ajax Amonia (limpiador con hidróxido de amonio),2.0,2.5,32,4.7,60,10,11,0.4669,0.6612,1.111,9066.7,6111.9,3230.1,0,,sensor
+13,2026-12-01 19:00:24,control,0.0,4,Solución salina 0.9 % tibia,2.0,2.5,32,4.7,60,10,11,0.3986,0.793,1.1109,10788.5,4927.8,3230.6,0,,sensor
+14,2026-12-01 19:08:22,otra,100.0,1,Gas,0.0,2.5,32,4.7,30,10,11,0.5358,2.4962,1.7781,7792.0,894.5,1793.7,0,,sensor

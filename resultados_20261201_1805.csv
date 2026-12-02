@@ -1,0 +1,19 @@
+﻿RESUMEN DEL CONTROL (R0 = promedio de Rs en el control; normal = mu ± 3 sigma)
+Sensor,Gas,n control,R0 (ohm),mu Rs/R0,sigma,Límite inferior,Límite superior,AUC (ROC),Corte ROC (|z|),Sensibilidad,Especificidad
+MQ-3,Etanol,2,9116.0,1.0000,0.5406,-0.6219,2.6219,0.500,0.776,0.500,1.000
+MQ-4,Metano,2,4426.4,1.0000,0.0359,0.8923,1.1077,0.500,4.203,0.500,1.000
+MQ-135,Amoniaco,2,3250.4,1.0000,0.0146,0.9563,1.0437,0.375,0.874,0.375,1.000
+Combinado (3 sensores),,2,,,,,,0.500,4.270,0.500,1.000
+
+MEDICIONES
+id,fecha_hora,muestra,concentracion_pct,repeticion,temperatura_c,RsR0_MQ-3,z_MQ-3,estado_MQ-3,RsR0_MQ-4,z_MQ-4,estado_MQ-4,RsR0_MQ-135,z_MQ-135,estado_MQ-135,distancia_combinada,estado_combinado,origen
+1,2026-12-01 16:36:57,control,0.0,1,32,1.3823,0.71,normal,1.0254,0.71,normal,1.0103,0.71,normal,1.22,normal,sensor
+2,2026-12-01 16:42:37,etanol,1.0,1,32,0.8058,-0.36,normal,0.8491,-4.20,anormal,1.0096,0.66,normal,4.27,anormal,sensor
+3,2026-12-01 16:54:35,etanol,5.0,1,32,0.1294,-1.61,normal,0.5181,-13.42,anormal,0.9873,-0.87,normal,13.55,anormal,sensor
+4,2026-12-01 17:04:15,etanol,15.0,1,32,0.1078,-1.65,normal,0.4433,-15.51,anormal,0.8974,-7.05,anormal,17.12,anormal,sensor
+5,2026-12-01 17:13:58,etanol,30.0,1,32,0.1476,-1.58,normal,0.2577,-20.68,anormal,0.9071,-6.38,anormal,21.70,anormal,sensor
+6,2026-12-01 17:30:48,amoniaco,5.0,1,32,0.6730,-0.60,normal,1.0024,0.07,normal,1.0002,0.01,normal,0.61,normal,sensor
+7,2026-12-01 17:32:12,amoniaco,1.0,1,32,0.7219,-0.51,normal,1.0078,0.22,normal,1.0024,0.16,normal,0.58,normal,sensor
+8,2026-12-01 17:34:30,amoniaco,15.0,1,32,0.6993,-0.56,normal,1.0246,0.68,normal,0.9959,-0.28,normal,0.93,normal,sensor
+9,2026-12-01 17:41:53,amoniaco,30.0,1,32,0.5805,-0.78,normal,0.9808,-0.53,normal,0.9913,-0.60,normal,1.11,normal,sensor
+10,2026-12-01 17:51:42,control,0.0,2,32,0.6177,-0.71,normal,0.9746,-0.71,normal,0.9897,-0.71,normal,1.22,normal,sensor
